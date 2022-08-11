@@ -1,0 +1,1 @@
+This SDK will allow you to develop your project on the Trilogy Online platform.
