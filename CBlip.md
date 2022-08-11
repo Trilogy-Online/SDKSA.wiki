@@ -26,8 +26,8 @@ The interface of the blip on the radar.
 | GetSprite        | Gets the displayed sprite.                                                                           | Yes                     | Yes                        |
 | SetColor         | Sets the color of the sprite.                                                                        | Yes                     | Yes                        |
 | GetColor         | Gets the color of the sprite.                                                                        | Yes                     | Yes                        |
-| ToggleShortRange | Toggles short range. This means whether the blip is only visible inside the radar or always visible. | Yes                     | Yes                        |
-| IsShortRange     | Checks short range.                                                                                  | Yes                     | Yes                        |
+| ToggleShortRange | Toggles the short range. This means whether the blip is only visible inside the radar or always visible. | Yes                     | Yes                        |
+| IsShortRange     | Checks the short range.                                                                                  | Yes                     | Yes                        |
 | SetScale         | Sets the scale of the sprite.                                                                        | Yes                     | Yes                        |
 | GetScale         | Gets the scale of the sprite.                                                                        | Yes                     | Yes                        |
 
