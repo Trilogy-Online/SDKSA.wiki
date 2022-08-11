@@ -1,1 +1,1 @@
-Welcome to the SDKSA wiki!
+This SDK is for the unofficial Trilogy Online modification, which adds multiplayer to GTA: The Trilogy — The Definitive Edition.
