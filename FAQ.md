@@ -16,3 +16,9 @@ A: Just call the `delete` operator for it.
 
 ## Q: How does multiplayer download resources to the client?
 A: The only thing that will download multiplayer is your gamemode DLL. It will be downloaded from the Trilogy Online servers. You will have to place it through your account on our website. All other resources you can download on your own after this DLL is started. You will need to write your own code to download the resources from your server. This solution will allow you to use your own resource protection algorithms, your own compression methods, etc.
+
+## Q: Can I implement a voice chat?
+A: You have all the CEF features for that.
+
+## Q: How can I interface with the database?
+A: You can use MySQL and MySQL Connector/C++ to do this. You can download MySQL Connector/C++ from the official [MySQL website](https://dev.mysql.com/downloads/connector/cpp/). More information can be found here [Connector/C++ 8.0 X DevAPI Reference](https://dev.mysql.com/doc/dev/connector-cpp/8.0/devapi_ref.html). Actually, you don't have to use MySQL. You can use whatever you prefer.
