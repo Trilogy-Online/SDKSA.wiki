@@ -41,6 +41,8 @@ void Startup(API::CGame& game)
 
 void Shutdown(API::CGame& game)
 {
+	game.SetState(nullptr);
+
 	game.ServerShutdown();
 }
 
